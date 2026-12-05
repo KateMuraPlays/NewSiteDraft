@@ -184,3 +184,13 @@ blockquote.t{margin:0;font-family:var(--display);font-style:italic;font-size:1.1
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease;}
 .reveal.in{opacity:1;transform:none;}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;}html{scroll-behavior:auto;}}
+
+/* blog archive */
+.blog-post img{border-radius:14px;border:1px solid var(--line);margin:14px 0;height:auto;}
+.blog-post iframe{width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:14px;}
+.blog-post figure{margin:14px 0;}
+.blog-post figcaption{font-size:.85rem;color:rgba(237,228,243,.7);}
+.blog-post + .blog-post{margin-top:56px;padding-top:40px;border-top:1px solid var(--line);}
+details.blog-old{border-radius:14px;margin-top:10px;background:rgba(64,19,93,.3);}
+details.blog-old summary{font-family:var(--display);font-size:1.1rem;letter-spacing:0;text-transform:none;color:var(--bone);}
+details.blog-old[open] summary{color:var(--glow);}
